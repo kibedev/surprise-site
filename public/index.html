@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Para Myllena · 26 de outubro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="sky"><canvas id="sky-canvas"></canvas></div>
+<div class="milkyway"></div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" data-screen-label="Abertura">
+  <span class="eyebrow reveal">Surpresinha de Dia dos Namorados</span>
+  <h1 class="reveal d1">
+    <span class="for">Para</span>
+    <span class="name">Myllena Hellen<br />Santos de Oliveira</span>
+  </h1>
+  <p class="pet reveal d2">minha pretinha, meu bem, meu amor</p>
+  <p class="intro reveal d3">Tem uma noite específica em que tudo começou, e o céu sabia disso. Role pra ver.</p>
+  <div class="scroll-cue reveal d3">
+    <span>role</span>
+    <span class="dot"></span>
+  </div>
+</header>
+
+<!-- ============ MÚSICA ============ -->
+<section class="block" data-screen-label="Nossa música">
+  <div class="wrap">
+    <div class="block-head reveal">
+      <span class="eyebrow">Antes de começar</span>
+      <h2>Põe a nossa <em>música</em> pra tocar</h2>
+    </div>
+
+    <div class="player reveal d1">
+      <audio id="song" preload="auto" loop src="azul.mp3"></audio>
+      <div class="disc">
+        <div class="label"><svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg></div>
+      </div>
+      <div class="meta">
+        <span class="eyebrow">Aperta o play</span>
+        <div class="title">Azul</div>
+        <div class="artist">Ivyson</div>
+        <div class="player-ctrl">
+          <button class="play-btn" aria-label="Tocar"></button>
+          <div class="bars"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <p class="hint">a música que me lembra de você</p>
+      </div>
+    </div>
+
+    <p class="starmap-caption reveal d2" style="margin-top:30px;">dá o play e segue rolando comigo 💛</p>
+  </div>
+</section>
+
+<!-- ============ CARTA ============ -->
+<section class="block" data-screen-label="Carta">
+  <div class="wrap">
+    <div class="block-head reveal">
+      <span class="eyebrow">Antes de tudo</span>
+      <h2>Uma <em>cartinha</em> pra você</h2>
+    </div>
+    <div class="letter reveal d1">
+      <p>Fiz isso pra você como um gesto de carinho, pra tentar expressar um pouco do que eu sinto por você.</p>
+      <p>Espero que a gente tenha muita coisa pela frente, porque desde a primeira vez que nos reencontramos, eu descobri que queria você comigo.</p>
+      <p class="sign">com todo meu amor ❤</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ O CÉU DAQUELA NOITE ============ -->
+<section class="starmap-sec" data-screen-label="O céu daquela noite">
+  <div class="wrap">
+    <div class="block-head reveal">
+      <span class="eyebrow">26 de outubro de 2025</span>
+      <h2>O céu <em>naquela</em> noite</h2>
+    </div>
+
+    <div class="starmap-card reveal d1">
+      <div class="starmap">
+        <canvas id="starmap-canvas"></canvas>
+        <div class="mw-glow"></div>
+        <div class="moon"></div>
+        <div class="horizon"></div>
+        <div class="starmap-overlay">
+          <div>
+            <div class="tag">Praia · ~21h</div>
+            <h3>A Lua alinhada com<br />o núcleo da Via Láctea</h3>
+            <p class="where">Litoral · domingo, 26 · 10 · 2025</p>
+          </div>
+          <div class="moon-chip"><span class="mini"></span> Lua crescente</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="starmap-caption reveal d2">Um espetáculo raro no céu. E, sem ninguém saber, algo ainda mais raro estava prestes a acontecer ali embaixo.</p>
+  </div>
+</section>
+
+<!-- ============ PRIMEIRO ENCONTRO ============ -->
+<section class="block" data-screen-label="Primeiro encontro">
+  <div class="wrap">
+    <div class="block-head reveal">
+      <span class="eyebrow">Como começou</span>
+      <h2>Nosso primeiro <em>encontro</em></h2>
+    </div>
+
+    <div class="encounter">
+      <p class="story reveal d1">O que ninguém sabia é que algo ainda mais raro iria acontecer: <em>você apareceu na minha frente</em> com o sorriso mais lindo que eu já vi. Passamos horas conversando e bebendo na praia, sem nos importar com mais nada além de viver aquele momento juntos.</p>
+
+      <div class="photo-row reveal d2">
+        <image-slot id="enc-1" src="foto-praia.jpeg" placeholder="Solte uma foto nossa 💛"></image-slot>
+        <image-slot id="enc-2" src="foto-noite.jpeg" placeholder="Solte outra foto 💛"></image-slot>
+      </div>
+
+      <div class="stats reveal d2">
+        <div class="stat"><div class="k">Data</div><div class="v">26 / 10 / 2025</div></div>
+        <div class="stat"><div class="k">Dia</div><div class="v">Domingo</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LINHA DO TEMPO ============ -->
+<section class="block" data-screen-label="Linha do tempo">
+  <div class="wrap">
+    <div class="block-head reveal">
+      <span class="eyebrow">Os nossos momentos</span>
+      <h2>Nossa linha do <em>tempo</em></h2>
+    </div>
+
+    <div class="timeline">
+
+      <div class="tl-month reveal"><span>outubro · 2025</span></div>
+      <div class="tl-item reveal">
+        <span class="node">24</span>
+        <div class="tl-body">
+          <h4>A conversa que virou a noite</h4>
+          <p>De 24 pra 25 passamos de um dia pro outro conversando sobre a nossa vida e o nosso passado. Uma das melhores conversas que já tivemos, e que eu acredito ter sido o que nos motivou a nos encontrar. Você, lindíssima, indo buscar um vinho no mercado do condomínio com o seu carmed rosa ❤</p>
+        </div>
+      </div>
+      <div class="tl-item featured reveal">
+        <span class="node">26</span>
+        <div class="tl-body">
+          <h4>Onde tudo começou</h4>
+          <p>A Lua alinhada com o núcleo da Via Láctea e você aparecendo com o sorriso mais lindo que eu já vi. Passamos horas conversando e bebendo na praia, sem nos importar com mais nada além de viver aquele momento juntos.</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>novembro · 2025</span></div>
+      <div class="tl-item reveal">
+        <span class="node">13</span>
+        <div class="tl-body">
+          <h4>40 km de moto só por você</h4>
+          <p>O dia em que decidi percorrer 40 km de moto pela primeira vez, só pra passar um tempinho com você. Faria de novo quantas vezes fossem precisas.</p>
+        </div>
+      </div>
+      <div class="tl-item featured reveal">
+        <span class="node">15</span>
+        <div class="tl-body">
+          <h4>O nosso primeiro beijo</h4>
+          <p>Passamos um fim de semana juntos, e foi quando demos o nosso primeiro beijo.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">30</span>
+        <div class="tl-body">
+          <h4>Meu aniversário em Olinda</h4>
+          <p>Mesmo cansada de um rolê que tinha dado, você tirou um tempo pra ir comemorar o meu aniversário comigo em Olinda.</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>dezembro · 2025</span></div>
+      <div class="tl-item reveal">
+        <span class="node">28</span>
+        <div class="tl-body">
+          <h4>Você atravessou a madrugada</h4>
+          <p>No meio da madrugada você decidiu sair de onde estava só pra poder me ver e dormir comigo.</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>janeiro · 2026</span></div>
+      <div class="tl-item reveal">
+        <span class="node">01</span>
+        <div class="tl-body">
+          <h4>O primeiro dia do ano com você</h4>
+          <p>Depois de aproveitar a virada, você veio aproveitar um tempinho comigo. Isso foi muito importante pra mim.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">25</span>
+        <div class="tl-body">
+          <h4>Você e a Alfaia</h4>
+          <p>Finalmente conheci um dos seus talentos: tocar Alfaia. Gostei muito de experienciar mais uma coisa que faz parte de você.</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>fevereiro · 2026</span></div>
+      <div class="tl-item reveal">
+        <span class="node">12</span>
+        <div class="tl-body">
+          <h4>Alceu Valença &amp; Nação Zumbi</h4>
+          <p>Fui prestigiar Alceu Valença em Olinda e realizei o seu sonho de conhecer a Nação Zumbi. Ainda lembro de você cantando "Sonho" olhando no meu olho.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">19</span>
+        <div class="tl-body">
+          <h4>Você foi me ver doente</h4>
+          <p>Eu estava doente e você fez algo de uma importância enorme pra mim: foi me visitar mesmo tendo que viajar em seguida. Aquilo me deixou feliz demais.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">23</span>
+        <div class="tl-body">
+          <h4>O pior café do mundo</h4>
+          <p>Dessa vez quem estava doente era você, e eu fiz questão de estar lá. Tomamos o pior café do mundo, mas o importante era estar ali com você.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">26</span>
+        <div class="tl-body">
+          <h4>Você conheceu o Brooklyn</h4>
+          <p>Você finalmente visitou o Brooklyn comigo!!!!</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>março · 2026</span></div>
+      <div class="tl-item reveal">
+        <span class="node">11</span>
+        <div class="tl-body">
+          <h4>Tattoo, rodízio e as primeiras flores</h4>
+          <p>Você lançou a tattoo no braço, fomos ao rodízio de carne no Ponteio e passamos no tão conhecido Quiosque 44, onde te dei flores pela primeira vez.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">13</span>
+        <div class="tl-body">
+          <h4>Comemorando o seu novo emprego</h4>
+          <p>Fomos comemorar o seu novo emprego em Lucy.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">15</span>
+        <div class="tl-body">
+          <h4>O Oscar, juntinhos</h4>
+          <p>Assistimos ao Oscar juntinhos, foi massa demais, mesmo você saindo bicuda porque o Wagner Moura não ganhou :(</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">21</span>
+        <div class="tl-body">
+          <h4>Conheci meu pequeno fã</h4>
+          <p>Finalmente conheci meu pequeno fã, o seu irmãozinho. Comemos uma pizza bem gostosa e foi massa ver aquele momento entre vocês.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">26</span>
+        <div class="tl-body">
+          <h4>Seu aniversário com a família</h4>
+          <p>Fomos comemorar o seu aniversário em Jardim SP, junto da sua família. Que bom poder fazer parte desse momento.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">28</span>
+        <div class="tl-body">
+          <h4>Seu aniversário com as amigas</h4>
+          <p>Comemoramos o seu aniversário com as suas amigas, mais um momento que amei fazer parte. Impossível esquecer o bolo da Casita que estava em "construção" kkkkkk</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">29</span>
+        <div class="tl-body">
+          <h4>As fotos que viraram meu fundo de tela</h4>
+          <p>Esse foi o dia em que você tirou a foto das nossas fotos do seu aniversário. Ficaram lindas, uso de fundo no celular até hoje.</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>abril · 2026</span></div>
+      <div class="tl-item reveal">
+        <span class="node">03</span>
+        <div class="tl-body">
+          <h4>O chalé</h4>
+          <p>Fomos pro chalé e foi massa demais. Um abraço pro João, que foi muito gente boa com a gente lá.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">08</span>
+        <div class="tl-body">
+          <h4>It Takes Two (a tentativa)</h4>
+          <p>A tentativa de jogar It Takes Two. Não levamos pra frente… mas quem sabe um dia ainda vem :)</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">14</span>
+        <div class="tl-body">
+          <h4>O aniversário da Mari</h4>
+          <p>O aniversário da Mari foi muito massa. Gostei que você quis que eu fosse. Ótimo momento e ótimo ambiente, mesmo você quase fazendo um barraco (com razão kkkk).</p>
+        </div>
+      </div>
+      <div class="tl-item featured reveal">
+        <span class="node">16</span>
+        <div class="tl-body">
+          <h4>O girassol com as nossas fotinhas</h4>
+          <p>Te dei o girassol com as nossas fotinhas e você amou. Fiquei muito feliz com isso. Você queria até levar pro fds pra não ficar longe &lt;3</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">17</span>
+        <div class="tl-body">
+          <h4>O aniversário da Marcy</h4>
+          <p>O fim de semana do aniversário da Marcy, pro qual você meio que já tinha me convidado sem ela nem saber. Que bom que me quis ali. Bebemos, cantamos, dançamos, jogamos, sorrimos, fizemos de tudo e mais um pouco :)</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">22</span>
+        <div class="tl-body">
+          <h4>Quase 1 kg de açaí</h4>
+          <p>O dia em que sem querer comprei quase 1 kg de açaí… e no fim ainda foi pouco kkkkkkk</p>
+        </div>
+      </div>
+
+      <div class="tl-month reveal"><span>maio · 2026</span></div>
+      <div class="tl-item reveal">
+        <span class="node">03</span>
+        <div class="tl-body">
+          <h4>Lasanha e o passinho do Jamal</h4>
+          <p>Fomos levar uma lasanha pra sua mãe e seu irmão, conversamos e jogamos um pouco. Foi muito legal (lembrando do seu irmão dançando o passinho do Jamal kkkkk).</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">10</span>
+        <div class="tl-body">
+          <h4>A unha e o churrasco de airfryer</h4>
+          <p>Tirei a fotinha da sua unha em homenagem à gente, ficou lindo. Também foi o dia do nosso primeiro churrasquinho de airfryer.</p>
+        </div>
+      </div>
+      <div class="tl-item featured reveal">
+        <span class="node">23</span>
+        <div class="tl-body">
+          <h4>O seu sim pra gente</h4>
+          <p>O dia do seu sim pra gente, ao som da banda Eddie. Em seguida fomos pra um forrózinho bom dimais.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <span class="node">30</span>
+        <div class="tl-body">
+          <h4>Bacurau, forró e o BK</h4>
+          <p>Fomos pra Bacurau e depois pra um forró, outro dia ótimo (Xeque Mate é boa, inclusive). Claro que tinha que ter o BK depois, onde conversamos sobre várias coisas, inclusive… kkkkkkk</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAQUI PRA FRENTE ============ -->
+<section class="block" data-screen-label="Daqui pra frente">
+  <div class="wrap">
+    <div class="block-head reveal">
+      <span class="eyebrow">E o que vem agora</span>
+      <h2>Daqui pra <em>frente</em></h2>
+    </div>
+    <div class="letter reveal d1">
+      <p>O que vem daqui pra frente é algo que eu quero e espero poder construir com você. Desde o primeiro dia eu sinto que é você, e quero poder demonstrar isso todos os dias.</p>
+      <p>Eu te amo cada vez mais. Me apaixono por você todos os dias, e todos os momentos com você são maravilhosos. Amo você: o seu sorriso, o seu olhar, o seu corpo, o seu cheiro, o seu toque. Amo também as suas filhas, inclusive a que não quer sair de perto de mim nunca :P</p>
+      <p>Uma coisa eu sei: se fosse preciso, eu escolheria você infinitas vezes.</p>
+      <p>Pra mim, você é o amor da minha vida.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="finale" data-screen-label="Mensagem final">
+  <div class="wrap">
+    <svg class="heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2 5 5.4 5c2 0 3.4 1.1 4.6 2.7C11.2 6.1 12.6 5 14.6 5 18 5 19.6 8.6 22 11.7 19.5 16.1 12 21 12 21z"/></svg>
+    <h2 class="reveal">De todas as coisas que aconteceram comigo,<br /><em>você</em> foi a melhor delas.</h2>
+    <p class="reveal d1" style="font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:clamp(1.15rem,3vw,1.5rem);max-width:520px;margin:18px auto 0;text-wrap:pretty;">Quem diria, não é?</p>
+    <p class="reveal d1" style="color:var(--ink-soft);max-width:480px;margin:26px auto 0;text-wrap:pretty;">Espero que tenha gostado.</p>
+    <p class="sign reveal d1">Feliz Dia dos Namorados, meu amor. Eu te amo ❤</p>
+    <p class="reveal d2" style="font-family:var(--script);color:var(--rose);font-size:clamp(1.3rem,4vw,1.9rem);margin-top:18px;">será que te deixei chokity?</p>
+  </div>
+</section>
+
+<script src="image-slot.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
