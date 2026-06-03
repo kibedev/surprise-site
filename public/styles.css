@@ -513,9 +513,9 @@ section { position: relative; }
 /* ============================================================
    Scroll reveal
    ============================================================ */
-.reveal { opacity: 0; transform: translateY(26px); transition: opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1); }
-.reveal.in { opacity: 1; transform: none; }
-.reveal.d1 { transition-delay: .12s } .reveal.d2 { transition-delay: .24s } .reveal.d3 { transition-delay: .36s }
+.js-reveal .reveal { opacity: 0; transform: translateY(26px); transition: opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1); }
+.js-reveal .reveal.in { opacity: 1; transform: none; }
+.js-reveal .reveal.d1 { transition-delay: .12s } .js-reveal .reveal.d2 { transition-delay: .24s } .js-reveal .reveal.d3 { transition-delay: .36s }
 
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
@@ -545,6 +545,26 @@ section { position: relative; }
 .cursor-star.click { transform: translate(-50%, -50%) scale(0.7); }
 .cursor-star.hover { transform: translate(-50%, -50%) scale(1.8) rotate(20deg); }
 .cursor-glow.hover { width: 84px; height: 84px; }
+
+.touch-ripple {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(231,154,168,0.24);
+  box-shadow: 0 0 0 2px rgba(231,154,168,0.25);
+  pointer-events: none;
+  z-index: 99999;
+  transform: translate(-50%, -50%) scale(0.2);
+  opacity: 0.8;
+  transition: transform .35s ease, opacity .35s ease;
+}
+.touch-ripple.active {
+  transform: translate(-50%, -50%) scale(1.8);
+  opacity: 0;
+}
 
 .spark {
   position: fixed; top: 0; left: 0;

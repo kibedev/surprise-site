@@ -140,8 +140,6 @@ function setupReveal() {
   check();
   window.addEventListener('scroll', check, { passive: true });
   window.addEventListener('resize', check);
-  // segurança: nada pode ficar invisível
-  setTimeout(() => document.querySelectorAll('.reveal').forEach(e => e.classList.add('in')), 2500);
 }
 
 /* ---------- Player + autoplay ---------- */
@@ -171,8 +169,42 @@ function setupPlayer() {
   audio.addEventListener('pause', uiPause);
 }
 
-/* ---------- Cursor estrela ---------- */
+/* ---------- Cursor estrela / toque ---------- */
+function setupTouchEffect() {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function spawnTouchRipple(x, y) {
+    const ripple = document.createElement('div');
+    ripple.className = 'touch-ripple';
+    ripple.style.left = x + 'px';
+    ripple.style.top = y + 'px';
+    document.body.appendChild(ripple);
+    requestAnimationFrame(() => ripple.classList.add('active'));
+    setTimeout(() => ripple.remove(), 500);
+  }
+
+  if (!reduce) {
+    document.addEventListener('touchstart', (e) => {
+      for (const touch of Array.from(e.changedTouches)) {
+        spawnTouchRipple(touch.clientX, touch.clientY);
+      }
+    }, { passive: true });
+
+    document.addEventListener('touchmove', (e) => {
+      for (const touch of Array.from(e.changedTouches)) {
+        spawnTouchRipple(touch.clientX, touch.clientY);
+      }
+    }, { passive: true });
+  }
+}
+
 function setupStarCursor() {
+  const hasTouch = ('ontouchstart' in window) || navigator.maxTouchPoints > 0 || navigator.msMaxTouchPoints > 0;
+  if (hasTouch) {
+    setupTouchEffect();
+    return;
+  }
+
   const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (!fine) return;
 
